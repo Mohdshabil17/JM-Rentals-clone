@@ -1,0 +1,40 @@
+.data-table__wrap {
+  overflow-x: auto;
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-gray-border);
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.data-table th, .data-table td {
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--color-gray-border);
+  white-space: nowrap;
+}
+.data-table th {
+  color: var(--color-gray-text);
+  font-weight: var(--fw-semibold);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.data-table__actions button {
+  background: none;
+  border: none;
+  color: var(--color-navy-dark);
+  font-weight: var(--fw-medium);
+  margin-right: 0.75rem;
+  font-size: 0.85rem;
+}
+.data-table__delete {
+  color: var(--color-primary-red) !important;
+}
+.data-table__empty {
+  padding: 2rem;
+  text-align: center;
+  color: var(--color-gray-text);
+}

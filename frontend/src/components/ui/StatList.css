@@ -1,0 +1,25 @@
+.stat-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem 2rem;
+  margin: 1.5rem 0 2rem;
+}
+.stat-list__item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  color: var(--color-gray-heading);
+  font-size: 0.95rem;
+}
+.stat-list__marker {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary-red);
+  flex-shrink: 0;
+}
+@media (max-width: 480px) {
+  .stat-list { grid-template-columns: 1fr; }
+}

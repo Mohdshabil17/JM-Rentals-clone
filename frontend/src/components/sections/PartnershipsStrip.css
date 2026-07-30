@@ -1,0 +1,12 @@
+.partnerships {
+  padding: var(--space-section-y-sm) 0;
+  border-bottom: 1px solid var(--color-gray-border);
+}
+.partnerships .section-heading {
+  margin-bottom: 0;
+}
+@media (max-width: 768px) {
+  .partnerships > div {
+    grid-template-columns: 1fr !important;
+  }
+}

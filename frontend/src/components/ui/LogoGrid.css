@@ -1,0 +1,27 @@
+.logo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+.logo-grid--centered {
+  justify-content: center;
+}
+
+.logo-grid__item img {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-grid--grayscale .logo-grid__item img {
+  filter: grayscale(1) opacity(0.6);
+  transition: filter 0.25s ease;
+}
+.logo-grid--grayscale .logo-grid__item img:hover {
+  filter: grayscale(0) opacity(1);
+}
+
+@media (max-width: 768px) {
+  .logo-grid__item img { height: 24px; }
+}
