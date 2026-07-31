@@ -7,11 +7,11 @@ export const PLACEHOLDER = {
 };
 
 export const PARTNER_LOGOS = [
-  { name: 'Fluor', logoUrl: '/src/assets/images/Logo_FLUOR.svg' },
-  { name: 'Technip', logoUrl: '/src/assets/images/Technip.svg' },
-  { name: 'Hyundai Engineering', logoUrl: '/src/assets/images/Hyundai_Motor_Company_logo.svg' },
-  { name: 'Samsung Engineering', logoUrl: '/src/assets/images/Samsung_old_logo_before_year_2015.svg' },
-  { name: 'Saipem', logoUrl: '/src/assets/images/Saipem_logo.svg' },
+  { name: 'Fluor', logoUrl: '/images/Logo_FLUOR.svg' },
+  { name: 'Technip', logoUrl: '/images/Technip.svg' },
+  { name: 'Hyundai Engineering', logoUrl: '/images/Hyundai_Motor_Company_logo.svg' },
+  { name: 'Samsung Engineering', logoUrl: '/images/Samsung_old_logo_before_year_2015.svg' },
+  { name: 'Saipem', logoUrl: '/images/Saipem_logo.svg' },
 ];
 
 export const VISION_LOGOS = [
